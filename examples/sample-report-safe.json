@@ -1,0 +1,32 @@
+{
+  "skill": "liquidity-lock-checker",
+  "version": "1.0.0",
+  "token": "SAFECOIN",
+  "pair": "SAFECOIN / WBNB",
+  "chain": "BSC",
+  "as_of": "2026-11-29",
+  "risk_score": 0,
+  "verdict": "SAFE TO TRADE",
+  "locked_pct": 95,
+  "burned_pct": 5,
+  "unlocked_pct": 0,
+  "lock_expires_days": 365,
+  "lp_total_usd": 250000,
+  "hard_blockers": [],
+  "flags": [],
+  "green_flags": [
+    "Only 0% of liquidity is unlocked.",
+    "Lock runs for 365 more days.",
+    "95% of liquidity is locked.",
+    "5% of LP tokens are burned (gone forever).",
+    "Lock held by verified locker Team Finance.",
+    "Contract owner renounced.",
+    "Token is not mintable.",
+    "Sell tax is 3%.",
+    "Pool holds $250000 of liquidity."
+  ],
+  "notes": [
+    "A SAFE TO TRADE verdict is not a guarantee: a lock can be real and the token can still fail, and facts the snapshot does not list cannot be scored. Re-check before every trade.",
+    "Unknown is unknown, not safe: a missing expiry or an unverified locker adds risk instead of assuming the best."
+  ]
+}

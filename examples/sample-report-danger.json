@@ -1,0 +1,51 @@
+{
+  "skill": "liquidity-lock-checker",
+  "version": "1.0.0",
+  "token": "RUGCOIN",
+  "pair": "RUGCOIN / WBNB",
+  "chain": "BSC",
+  "as_of": "2026-11-29",
+  "risk_score": 100,
+  "verdict": "DO NOT TRADE",
+  "locked_pct": 0,
+  "burned_pct": 0,
+  "unlocked_pct": 100,
+  "lock_expires_days": null,
+  "lp_total_usd": 8000,
+  "hard_blockers": [
+    "No liquidity is locked or burned \u2014 the whole pool can be pulled by the deployer at any moment.",
+    "Token is mintable and the owner is NOT renounced \u2014 supply can be inflated and dumped on holders."
+  ],
+  "flags": [
+    {
+      "flag": "majority_unlocked",
+      "weight": 35,
+      "reason": "More than half the liquidity (100%) is free to pull."
+    },
+    {
+      "flag": "owner_not_renounced",
+      "weight": 15,
+      "reason": "Owner is NOT renounced \u2014 owner-only functions are still live."
+    },
+    {
+      "flag": "mintable",
+      "weight": 20,
+      "reason": "Token contract can mint new supply."
+    },
+    {
+      "flag": "sell_tax_over_25",
+      "weight": 25,
+      "reason": "Sell tax is 30% \u2014 above the 25% cut-off."
+    },
+    {
+      "flag": "thin_liquidity",
+      "weight": 10,
+      "reason": "Pool is only $8000 \u2014 below the $15,000 minimum."
+    }
+  ],
+  "green_flags": [],
+  "notes": [
+    "A SAFE TO TRADE verdict is not a guarantee: a lock can be real and the token can still fail, and facts the snapshot does not list cannot be scored. Re-check before every trade.",
+    "Unknown is unknown, not safe: a missing expiry or an unverified locker adds risk instead of assuming the best."
+  ]
+}
